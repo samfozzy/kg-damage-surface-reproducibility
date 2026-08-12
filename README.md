@@ -34,6 +34,9 @@ that read the submitted manuscript `.docx` directly for parity with the markdown
   national temperature anomalies, 1961-2022), Berkeley Earth land temperature
   compilations (1951-1980 climatologies, both country and major-city series), and Our
   World in Data GDP per capita (harmonized World Bank and Maddison Project series)
+- `raw/` — the original source files the panel was built from: FAOSTAT's temperature-change
+  bulk file and its ISO code lookup, Berkeley Earth's country-level and major-city
+  temperature series, and a supplementary global climate-impact compilation
 
 ### `code/`
 Six sequential scripts reproduce every number and figure in the paper from the raw panel:
